@@ -5,6 +5,6 @@ language that supercharges Common Lisp.
 
 |---------+-------------------------------------------------|
 | source  | git:https://github.com/coalton-lang/coalton.git |
-| commit  | c8ecc7e                                         |
+| commit  | a275ffa                                         |
 | systems | coalton                                         |
 |---------+-------------------------------------------------|
